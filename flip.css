@@ -1,0 +1,144 @@
+body{
+    margin: 0;
+    font-family:  Arial, sans-serif;
+}
+.navbar{
+    background-color: rgb(6, 118, 255);
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    height: 40px;
+    padding: 10px;
+    
+
+}
+.head{
+  padding:10px;
+  position: relative;
+  left: 30px;
+}
+.right-nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 0px;
+    gap: 5px;
+    padding:20px;
+    color: white;
+    font-weight: bolder;
+    font-size: 15px;
+}
+.searchbar{
+    width: 320px;
+    padding-left: 10px;  
+}
+.search-icon{
+    position: relative;
+    left: 325px;
+    top: 10px;
+}
+.login{
+    width: 100px;
+    height:30px ;
+    color: rgb(36, 87, 253);
+    font-weight: bold;
+}
+.login-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.section1{
+    display: flex;
+    justify-content: space-evenly;
+    background-color:white;
+    box-shadow: 1px 1px 1px grey;
+}
+.catagory{
+    display: flex;
+    gap: 5px;
+    padding: 15px;
+}
+.cat-icon{
+    height: 15px;
+}
+.cat-name{
+    font-size: small;
+    font-weight: bold;
+}
+.section2{
+    display: flex;
+    justify-content: center;
+
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 125px;
+    box-shadow: 0px 0px 1px 1px gray;
+    width: 850px;
+    
+}
+.left-box{
+    background-color: rgb(42, 83, 247);
+    height: 420px;
+    width: 350px;
+    color: white;
+    padding: 40px;
+}
+.para{
+    color: rgb(201, 199, 199);
+    font-size: large;
+    line-height: 25px;
+}
+.right-box{
+    background-color: white;
+    height: 420px;
+    width: 500px;
+    padding: 40px;
+}
+.input-box{
+    width: 400px;
+    padding: 10px;
+    border:0px;
+    border-bottom: 1px solid grey;
+    outline: none;
+    font-size: 15px;
+    padding-top: 20px;
+}
+.para1{
+    font-size: 12px;
+    color: grey;
+    padding-top: 30px;
+}
+.otp{
+    width: 420px;
+    padding: 20px;
+    background-color: orangered;
+    color: white;
+    border-radius: 3px;
+    border: none;
+    font-weight: bold;
+}
+.otp-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.para2-button{
+    display: flex;
+    justify-content: center;
+    margin-top: 240px;
+}
+.para2{
+    border: none;
+    background-color: white;
+    color: blue;
+    font-weight: bold;
+}
+.fixed{
+    position: fixed;
+    width: 100%;
+}
